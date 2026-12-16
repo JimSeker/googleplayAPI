@@ -17,11 +17,11 @@
     "express": "^5.2.1",
     "firebase-admin": "^14.0.0",
     "googleapi": "^1.0.2",
-    "googleapis": "^189.0.0",
+    "googleapis": "^191.0.0",
     "mariadb": "^3.4.0"
   },
   "allowScripts": {
-    "@firebase/util@1.15.3": true,
-    "protobufjs@7.6.6": true
+    "protobufjs@7.6.6": true,
+    "@firebase/util@1.15.4": true
   }
 }
